@@ -1,4 +1,11 @@
 package org.example.graph.topo;
 
-public class TopologicalSort {
+import java.util.*;
+
+/**
+ * Interface for topological sorting algorithms
+ */
+public interface TopologicalSort {
+    List<Integer> sort();
+    boolean isDAG();
 }
